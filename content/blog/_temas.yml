@@ -334,7 +334,7 @@ temas:
       entrega — e o que perguntar antes de fechar a reserva"
     categoria: "Photography & Events"
     prioridade: 1
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-tempo-demora-a-entrega-das-fotografias
     tema: "Quanto tempo depois do evento recebo as fotografias"
@@ -342,7 +342,7 @@ temas:
       costuma sair caro ou sair mal"
     categoria: "Photography & Events"
     prioridade: 1
-    estado: por-escrever
+    estado: publicado
 
   - slug: o-que-e-preciso-para-comecar-um-podcast
     tema: "O que é preciso para uma marca começar um podcast"
@@ -350,7 +350,7 @@ temas:
       bem, sem gastar num estúdio que a maioria das marcas não precisa"
     categoria: "Podcasts"
     prioridade: 1
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-tempo-demora-a-editar-um-episodio-de-podcast
     tema: "Quanto tempo demora a gravar e editar um episódio de podcast"
