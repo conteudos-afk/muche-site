@@ -42,7 +42,7 @@ Na secção «Trabalho», o site mostra a imagem de um portátil (na versão par
 
 ### Cookies e armazenamento no browser
 
-O site não define cookies. Só guarda no teu browser o idioma que escolheres, e isso fica só contigo. Os pormenores estão na [política de cookies](/cookies/).
+O site não define cookies. Só guarda no teu browser o idioma que escolheres e, se jogares ao jogo em /jogo/, o teu progresso e a tua preferência de som, e isso fica só contigo. Os pormenores estão na [política de cookies](/cookies/).
 
 ### Decisões automatizadas e perfis
 

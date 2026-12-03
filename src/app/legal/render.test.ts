@@ -18,7 +18,7 @@ test('cada página legal sai com o título, a data e o texto, e nada escondido',
     /* O estado inicial do `motion` esconderia o texto a quem não corre JS. */
     expect(h).not.toMatch(/opacity:0[;"]/)
     expect(h).toContain(lang === 'pt' ? 'Última atualização' : 'Last updated')
-    expect(h).toContain(lang === 'pt' ? '19 de novembro de 2026' : '19 November 2026')
+    expect(h).toContain(lang === 'pt' ? '3 de dezembro de 2026' : '3 December 2026')
     expect(h).not.toContain('<iframe')
     expect(h).not.toContain('teentac.pt/"')
   }

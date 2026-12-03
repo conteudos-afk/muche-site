@@ -42,7 +42,7 @@ In the "Work" section, the site shows an image of a laptop (on the desktop versi
 
 ### Cookies and browser storage
 
-The site sets no cookies. It only stores the language you choose in your browser, and that stays with you. The details are in the [cookie policy](/en/cookies/).
+The site sets no cookies. It only stores in your browser the language you choose and, if you play the game at /jogo/, your progress and your sound preference, and that stays with you. The details are in the [cookie policy](/en/cookies/).
 
 ### Automated decisions and profiling
 
