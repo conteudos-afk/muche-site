@@ -58,7 +58,7 @@ temas:
       boa a vender e fraca a executar"
     categoria: "Branding & Visual Identity"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-custa-um-podcast-de-marca
     tema: "Quanto custa produzir um podcast de marca"
@@ -82,7 +82,7 @@ temas:
       incompleto é o que mais atrasa projetos"
     categoria: "Graphic Design"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: video-para-redes-vs-video-de-marca
     tema: "Vídeo para redes sociais ou vídeo de marca: qual é que precisas"
@@ -358,7 +358,7 @@ temas:
       costuma demorar mais do que a própria gravação"
     categoria: "Podcasts"
     prioridade: 1
-    estado: por-escrever
+    estado: publicado
 
   - slug: vale-a-pena-uma-marca-ter-podcast
     tema: "Vale a pena uma marca ter um podcast"
