@@ -90,7 +90,7 @@ temas:
       Como decidir sem fazer os dois mal"
     categoria: "Video Production"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-tempo-dura-um-site
     tema: "Quanto tempo dura um site antes de precisar de ser refeito"
@@ -98,7 +98,7 @@ temas:
       como adiar o refazer sem o negar"
     categoria: "Web Design"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: fotografo-de-evento-o-que-pedir
     tema: "O que pedir a um fotógrafo de evento antes do dia"
@@ -106,7 +106,7 @@ temas:
       direitos de uso, antes e não depois"
     categoria: "Photography & Events"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-custa-um-logotipo
     tema: "Quanto custa criar um logótipo"
