@@ -140,7 +140,7 @@ temas:
       não representa o negócio a uma que nunca representou bem nada"
     categoria: "Branding & Visual Identity"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: que-ficheiros-recebo-com-um-logotipo
     tema: "Que ficheiros recebo depois de encomendar um logótipo"
@@ -164,7 +164,7 @@ temas:
       custa mais tarde corrigir uma identidade feita à pressa"
     categoria: "Branding & Visual Identity"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-tempo-demora-um-video-de-marca
     tema: "Quanto tempo demora a produção de um vídeo de marca"
@@ -189,7 +189,7 @@ temas:
       amadores com boa câmara"
     categoria: "Video Production"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: o-que-corre-mal-numa-rodagem
     tema: "O que costuma correr mal numa rodagem e como evitar"
