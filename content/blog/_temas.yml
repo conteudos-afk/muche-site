@@ -197,7 +197,7 @@ temas:
       boa pré-produção já resolveu antes de a câmara ligar"
     categoria: "Video Production"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-custa-um-video-para-redes-sociais
     tema: "Quanto custa um vídeo para redes sociais"
@@ -213,7 +213,7 @@ temas:
       decidir o que fazer primeiro consoante o objetivo"
     categoria: "Video Production"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: porque-e-que-um-video-de-marca-demora-tanto
     tema: "Porque é que um vídeo de marca bem feito demora tanto tempo a produzir"
@@ -245,7 +245,7 @@ temas:
       lançamento — a parte do contrato que quase ninguém lê antes de assinar"
     categoria: "Web Design"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: agencia-ou-template-vale-a-pena-pagar-mais
     tema: "Vale a pena pagar mais por um site feito por uma agência em vez de um
