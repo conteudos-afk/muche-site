@@ -254,7 +254,7 @@ temas:
       performance, e um site que não parece igual a mil outros"
     categoria: "Web Design"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-custa-manter-um-site
     tema: "Quanto custa manter um site depois de lançado"
@@ -294,7 +294,7 @@ temas:
       e se o trabalho resolveu o problema do cliente ou só ficou bonito"
     categoria: "Graphic Design"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
 
   - slug: designer-ou-canva-que-diferenca-faz
     tema: "Que diferença faz contratar um designer em vez de usar o Canva"
@@ -375,4 +375,4 @@ temas:
       prazo"
     categoria: "Podcasts"
     prioridade: 2
-    estado: por-escrever
+    estado: publicado
