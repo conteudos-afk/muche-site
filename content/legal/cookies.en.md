@@ -24,11 +24,11 @@ Two things, and neither leaves your device: the language you chose and, if you p
 
 ### The game
 
-At [/jogo/](/jogo/) there is a game, *Muche vs. Stressalot*, which stores what you have done so that you do not start from scratch every time.
+At [/jogo/](/jogo/) there is a game, *Quem Fica Sem Meias?*, which stores what you have done so that you do not start from scratch every time.
 
-- **Names:** `muche.prog` and `muche.sound`
+- **Names:** `muche.prog`, `muche.sound` and `muche.dev`
 - **Where:** your browser's `localStorage`, same as the language.
-- **Content:** your best score on each level, the levels you finished, the socks you won, and whether sound is on.
+- **Content:** your best score on each level, the levels you finished, the socks you won, whether sound is on, and whether you switched on developer mode (a hidden option, off by default).
 - **When it is stored:** while you play. If you never open the game page, nothing is stored.
 - **What for:** so the game remembers your progress and your sound preference.
 - **Duration:** it does not expire. It stays until you delete it.

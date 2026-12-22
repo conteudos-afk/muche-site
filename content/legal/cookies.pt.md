@@ -24,11 +24,11 @@ Duas coisas, e nenhuma delas sai do teu dispositivo: o idioma que escolheste e, 
 
 ### O jogo
 
-Em [/jogo/](/jogo/) há um jogo, o *Muche vs. Stressalot*, que guarda o que já fizeste para não recomeçares do zero de cada vez.
+Em [/jogo/](/jogo/) há um jogo, o *Quem Fica Sem Meias?*, que guarda o que já fizeste para não recomeçares do zero de cada vez.
 
-- **Nomes:** `muche.prog` e `muche.sound`
+- **Nomes:** `muche.prog`, `muche.sound` e `muche.dev`
 - **Onde:** o `localStorage` do teu browser, tal como o idioma.
-- **Conteúdo:** os teus recordes em cada nível, os níveis que acabaste, as meias que ganhaste e se o som está ligado.
+- **Conteúdo:** os teus recordes em cada nível, os níveis que acabaste, as meias que ganhaste, se o som está ligado e se ligaste o modo de programador (uma opção escondida, desligada por omissão).
 - **Quando é guardado:** enquanto jogas. Se nunca abrires a página do jogo, não fica nada guardado.
 - **Para quê:** para o jogo se lembrar do teu progresso e da tua preferência de som.
 - **Duração:** não expira. Fica até o apagares.
