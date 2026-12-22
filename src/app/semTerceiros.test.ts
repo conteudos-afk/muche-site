@@ -64,13 +64,13 @@ test('nada em public/ vai buscar seja o que for a outro domínio', () => {
 test('o jogo só guarda as chaves que a política de cookies declara', () => {
   const jogo = ler('public/jogo/index.html')
   const chaves = [...jogo.matchAll(/store\.(?:get|set)\(\s*'([^']+)'/g)].map(m => m[1])
-  expect([...new Set(chaves)].sort()).toEqual(['muche.prog', 'muche.sound'])
+  expect([...new Set(chaves)].sort()).toEqual(['muche.dev', 'muche.prog', 'muche.sound'])
   /* E que não há outra porta para o armazenamento além do `store`. */
   expect(jogo.match(/localStorage/g)).toHaveLength(2)
   expect(jogo).not.toMatch(/sessionStorage|indexedDB|document\s*\.\s*cookie/)
   /* Política de cookies: as duas chaves e a página do jogo têm de lá estar. */
   for (const pol of ['content/legal/cookies.pt.md', 'content/legal/cookies.en.md']) {
-    for (const k of ['muche.prog', 'muche.sound', '/jogo/']) {
+    for (const k of ['muche.prog', 'muche.sound', 'muche.dev', '/jogo/']) {
       expect(ler(pol), `${pol} — falta ${k}`).toContain(k)
     }
   }
