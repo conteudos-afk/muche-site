@@ -132,7 +132,7 @@ temas:
       jargão — e onde cada um começa e acaba"
     categoria: "Branding & Visual Identity"
     prioridade: 3
-    estado: por-escrever
+    estado: publicado
 
   - slug: como-saber-se-preciso-de-rebranding
     tema: "Como saber se a minha empresa precisa de um rebranding"
@@ -221,7 +221,7 @@ temas:
       — e porque a maior parte do tempo não se vê no resultado final"
     categoria: "Video Production"
     prioridade: 3
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-tempo-demora-a-fazer-um-site
     tema: "Quanto tempo demora a fazer um site"
@@ -270,7 +270,7 @@ temas:
       site bonito não é sinónimo de um site visível"
     categoria: "Web Design"
     prioridade: 3
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-custa-design-para-redes-sociais
     tema: "Quanto custa design gráfico para redes sociais"
