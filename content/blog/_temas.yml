@@ -302,7 +302,7 @@ temas:
       invisível de uma marca que se parece com muitas outras"
     categoria: "Graphic Design"
     prioridade: 3
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-tempo-demora-material-grafico-campanha
     tema: "Quanto tempo demora a criar o material gráfico de uma campanha"
@@ -318,7 +318,7 @@ temas:
       imagem numa página faz diferença mensurável"
     categoria: "Graphic Design"
     prioridade: 3
-    estado: por-escrever
+    estado: publicado
 
   - slug: quanto-custa-fotografia-de-produto
     tema: "Quanto custa uma sessão de fotografia de produto"
@@ -366,7 +366,7 @@ temas:
       se o teu tem, antes de investires no equipamento"
     categoria: "Podcasts"
     prioridade: 3
-    estado: por-escrever
+    estado: publicado
 
   - slug: como-escolher-quem-produz-o-podcast
     tema: "Como escolher quem produz o podcast da empresa"
